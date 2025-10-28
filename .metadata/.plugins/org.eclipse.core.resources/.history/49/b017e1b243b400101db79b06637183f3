@@ -1,0 +1,26 @@
+package h2;
+
+public class H2_main {
+
+	public static void main(String[] args) {
+		int i = 3 , j = 2 , k = 3;
+		int min, max;
+		
+		if( i<j && i<k ) {
+			min = i;
+			System.out.print(min);
+		}
+		else if ( j<i && j<k) {
+			min = j;
+			System.out.print(min);
+		}
+		else if ( k<i && k<j) {
+			min = k;
+			System.out.print(min);
+		}
+		
+		
+
+	}
+
+}
