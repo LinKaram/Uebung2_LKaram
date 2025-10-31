@@ -20,7 +20,6 @@ public class H3_main {
 		else {
 			k = -10;
 		}
-		System.out.print(k);
 	}
 
 }

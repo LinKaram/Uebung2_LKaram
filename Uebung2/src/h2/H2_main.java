@@ -27,9 +27,6 @@ public class H2_main {
 			max = k;			
 		}
 		
-		System.out.print(" Das Minimum ist: " + min 
-						+ " und das Maximum ist:" + max);
-		
 
 	}
 

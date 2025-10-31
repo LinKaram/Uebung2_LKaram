@@ -6,11 +6,7 @@ public class H1_main {
 		int z = 18;
 		if (z>10) {
 			z= z-10;
-			System.out.print(z);
 			}
-		else {
-			System.out.print(z);
-		}
 	}
 
 }
